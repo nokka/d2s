@@ -1372,7 +1372,7 @@ var magicalProperties = map[uint64]MagicalProperty{
 	152: {Bits: []uint{1}, Name: "Indestructible"},
 	153: {Bits: []uint{1}, Name: "Cannot Be Frozen"},
 	154: {Bits: []uint{7}, Bias: 20, Name: "{0}% Slower Stamina Drain"},
-	155: {Bits: []uint{10, 7}, Name: "{0}% Chance to Reanimate Target"},
+	155: {Bits: []uint{10, 7}, Name: "{1}% Chance to Reanimate Target"},
 	156: {Bits: []uint{7}, Name: "Piercing Attack"},
 	157: {Bits: []uint{7}, Name: "Fires Magic Arrows"},
 	158: {Bits: []uint{7}, Name: "Fires Explosive Arrows or Bolts"},
